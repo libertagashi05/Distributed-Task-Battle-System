@@ -2,8 +2,6 @@
 
 Projekt për lëndën **Programimi i Distribuar**: aplikacion Java i shpërndarë me Socket/ServerSocket, multithreading, mikroshërbime dhe Java RMI.
 
-Raporti i plotë: [docs/RAPORTI.md](docs/RAPORTI.md), diagrami: [docs/arkitektura.svg](docs/arkitektura.svg)
-
 ## Kompilimi
 
 Duhet JDK 17+ (`java -version`). Nuk ka librari të jashtme.
