@@ -1,0 +1,54 @@
+==================== SOLVER-Alice started ====================
+[13:27:39.393] [SOLVER-Alice] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+---------------------------------------------------------------------
+ SOLVER 'Alice' commands
+   list                   show tasks waiting for an answer
+   <taskId> <answer>      answer a task,  e.g.  T001 olleh
+   solve <taskId> <answer>  (same as above)
+   auto on|off            let the worker threads solve tasks automatically
+   score                  show the scoreboard (Java RMI)
+   help | quit
+ YES/NO tasks also accept: po / jo, true / false
+---------------------------------------------------------------------
+[13:27:39.437] [SOLVER-Alice] [INFO ] [gateway-reader] TCP connection established 127.0.0.1:53077 -> localhost:5000. Registering as SOLVER 'Alice'
+[13:27:39.442] [SOLVER-Alice] [INFO ] [gateway-reader] REGISTERED at Gateway: Welcome Alice! Online services: TASK=[] SOLVER=[Alice] SCORE=[ScoreKeeper]
+[13:27:39.520] [SOLVER-Alice] [INFO ] [gateway-reader] [Gateway] SOLVER 'Bot' joined from 127.0.0.1:53078
+[13:27:41.489] [SOLVER-Alice] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' joined from 127.0.0.1:53079
+[13:27:59.915] [SOLVER-Alice] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' disconnected (connection lost (Connection reset))
+[13:28:01.683] [SOLVER-Alice] [INFO ] [gateway-reader] [Gateway] SOLVER 'Bot' disconnected (connection lost (Connection reset))
+==================== SOLVER-Alice started ====================
+[13:31:38.536] [SOLVER-Alice] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+---------------------------------------------------------------------
+ SOLVER 'Alice' commands
+   list                   show tasks waiting for an answer
+   <taskId> <answer>      answer a task,  e.g.  T001 olleh
+   solve <taskId> <answer>  (same as above)
+   auto on|off            let the worker threads solve tasks automatically
+   score                  show the scoreboard (Java RMI)
+   help | quit
+ YES/NO tasks also accept: po / jo, true / false
+---------------------------------------------------------------------
+[13:31:38.587] [SOLVER-Alice] [INFO ] [gateway-reader] TCP connection established 127.0.0.1:54499 -> localhost:5000. Registering as SOLVER 'Alice'
+[13:31:38.591] [SOLVER-Alice] [INFO ] [gateway-reader] REGISTERED at Gateway: Welcome Alice! Online services: TASK=[] SOLVER=[Alice] SCORE=[ScoreKeeper]
+[13:31:38.663] [SOLVER-Alice] [INFO ] [gateway-reader] [Gateway] SOLVER 'Bot' joined from 127.0.0.1:54500
+[13:31:40.539] [SOLVER-Alice] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' joined from 127.0.0.1:54502
+[13:33:22.417] [SOLVER-Alice] [WARN ] [gateway-reader] Cannot reach Gateway at localhost:5000 -> Connection reset
+[13:33:22.418] [SOLVER-Alice] [INFO ] [gateway-reader] Reconnecting in 3 seconds...
+==================== SOLVER-Alice started ====================
+[13:44:48.467] [SOLVER-Alice] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+---------------------------------------------------------------------
+ SOLVER 'Alice' commands
+   list                   show tasks waiting for an answer
+   <taskId> <answer>      answer a task,  e.g.  T001 olleh
+   solve <taskId> <answer>  (same as above)
+   auto on|off            let the worker threads solve tasks automatically
+   score                  show the scoreboard (Java RMI)
+   help | quit
+ YES/NO tasks also accept: po / jo, true / false
+---------------------------------------------------------------------
+[13:44:48.507] [SOLVER-Alice] [INFO ] [gateway-reader] TCP connection established 127.0.0.1:64342 -> localhost:5000. Registering as SOLVER 'Alice'
+[13:44:48.512] [SOLVER-Alice] [INFO ] [gateway-reader] REGISTERED at Gateway: Welcome Alice! Online services: TASK=[] SOLVER=[Alice] SCORE=[ScoreKeeper]
+[13:44:48.600] [SOLVER-Alice] [INFO ] [gateway-reader] [Gateway] SOLVER 'Bot' joined from 127.0.0.1:64343
+[13:44:50.423] [SOLVER-Alice] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' joined from 127.0.0.1:64344
+[13:44:58.464] [SOLVER-Alice] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' disconnected (connection lost (Connection reset))
+[13:44:59.783] [SOLVER-Alice] [INFO ] [gateway-reader] [Gateway] SOLVER 'Bot' disconnected (connection lost (Connection reset))

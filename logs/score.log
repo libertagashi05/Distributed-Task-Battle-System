@@ -1,0 +1,103 @@
+==================== SCORE started ====================
+[13:27:37.471] [SCORE] [INFO ] [main] No saved scoreboard found, starting empty (data\scoreboard.json)
+[13:27:37.584] [SCORE] [INFO ] [main] RMI Scoreboard published at rmi://192.168.1.10:1099/Scoreboard (object port 1100)
+[13:27:37.584] [SCORE] [INFO ] [main] If other laptops cannot reach it, restart with --advertise-ip <this laptop's Wi-Fi IP>
+[13:27:37.590] [SCORE] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+Score Service commands:  board | tasks | reset | help | quit
+[13:27:37.609] [SCORE] [INFO ] [gateway-reader] TCP connection established 127.0.0.1:53076 -> localhost:5000. Registering as SCORE 'ScoreKeeper'
+[13:27:37.618] [SCORE] [INFO ] [gateway-reader] REGISTERED at Gateway: Welcome ScoreKeeper! Online services: TASK=[] SOLVER=[] SCORE=[ScoreKeeper]
+[13:27:39.441] [SCORE] [INFO ] [gateway-reader] [Gateway] SOLVER 'Alice' joined from 127.0.0.1:53077
+[13:27:39.520] [SCORE] [INFO ] [gateway-reader] [Gateway] SOLVER 'Bot' joined from 127.0.0.1:53078
+[13:27:41.489] [SCORE] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' joined from 127.0.0.1:53079
+[13:27:41.720] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:27:43.735] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:27:45.739] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:27:47.742] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:27:49.747] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:27:51.750] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:27:53.757] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:27:55.759] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:27:57.764] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:27:59.915] [SCORE] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' disconnected (connection lost (Connection reset))
+[13:28:01.684] [SCORE] [INFO ] [gateway-reader] [Gateway] SOLVER 'Bot' disconnected (connection lost (Connection reset))
+[13:28:02.998] [SCORE] [INFO ] [gateway-reader] [Gateway] SOLVER 'Alice' disconnected (connection lost (Connection reset))
+==================== SCORE started ====================
+[13:31:36.439] [SCORE] [INFO ] [main] No saved scoreboard found, starting empty (data\scoreboard.json)
+[13:31:36.521] [SCORE] [INFO ] [main] RMI Scoreboard published at rmi://192.168.1.10:1099/Scoreboard (object port 1100)
+[13:31:36.521] [SCORE] [INFO ] [main] If other laptops cannot reach it, restart with --advertise-ip <this laptop's Wi-Fi IP>
+[13:31:36.527] [SCORE] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+Score Service commands:  board | tasks | reset | help | quit
+[13:31:36.543] [SCORE] [INFO ] [gateway-reader] TCP connection established 127.0.0.1:54496 -> localhost:5000. Registering as SCORE 'ScoreKeeper'
+[13:31:36.551] [SCORE] [INFO ] [gateway-reader] REGISTERED at Gateway: Welcome ScoreKeeper! Online services: TASK=[] SOLVER=[] SCORE=[ScoreKeeper]
+[13:31:38.590] [SCORE] [INFO ] [gateway-reader] [Gateway] SOLVER 'Alice' joined from 127.0.0.1:54499
+[13:31:38.663] [SCORE] [INFO ] [gateway-reader] [Gateway] SOLVER 'Bot' joined from 127.0.0.1:54500
+[13:31:40.540] [SCORE] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' joined from 127.0.0.1:54502
+[13:31:40.651] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:31:42.666] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:31:44.672] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:31:46.676] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:31:48.680] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:31:50.685] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:31:52.689] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:31:54.694] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:31:56.699] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:31:58.702] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:00.705] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:02.709] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:04.712] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:06.715] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:08.720] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:10.725] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:12.730] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:14.736] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:16.743] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:18.758] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:20.776] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:22.793] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:24.800] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:26.808] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:28.826] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:30.836] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:32.854] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:34.861] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:36.878] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:38.884] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:40.903] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:42.923] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:44.927] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:46.943] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:48.956] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:50.973] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:52.986] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:55.003] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:57.014] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:32:59.030] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:33:01.043] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:33:03.048] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:33:05.056] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:33:07.059] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:33:09.063] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:33:11.067] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:33:13.071] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:33:15.076] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:33:17.081] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:33:22.415] [SCORE] [WARN ] [gateway-reader] Cannot reach Gateway at localhost:5000 -> Connection reset
+[13:33:22.418] [SCORE] [INFO ] [gateway-reader] Reconnecting in 3 seconds...
+==================== SCORE started ====================
+[13:44:46.421] [SCORE] [INFO ] [main] No saved scoreboard found, starting empty (data\scoreboard.json)
+[13:44:46.496] [SCORE] [INFO ] [main] RMI Scoreboard published at rmi://192.168.1.10:1099/Scoreboard (object port 1100)
+[13:44:46.497] [SCORE] [INFO ] [main] If other laptops cannot reach it, restart with --advertise-ip <this laptop's Wi-Fi IP>
+[13:44:46.501] [SCORE] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+Score Service commands:  board | tasks | reset | help | quit
+[13:44:46.514] [SCORE] [INFO ] [gateway-reader] TCP connection established 127.0.0.1:64341 -> localhost:5000. Registering as SCORE 'ScoreKeeper'
+[13:44:46.521] [SCORE] [INFO ] [gateway-reader] REGISTERED at Gateway: Welcome ScoreKeeper! Online services: TASK=[] SOLVER=[] SCORE=[ScoreKeeper]
+[13:44:48.511] [SCORE] [INFO ] [gateway-reader] [Gateway] SOLVER 'Alice' joined from 127.0.0.1:64342
+[13:44:48.600] [SCORE] [INFO ] [gateway-reader] [Gateway] SOLVER 'Bot' joined from 127.0.0.1:64343
+[13:44:50.423] [SCORE] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' joined from 127.0.0.1:64344
+[13:44:50.545] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:44:52.559] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:44:54.565] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:44:56.570] [SCORE] [INFO ] [RMI TCP Connection(2)-192.168.1.10] RMI call getScoreboard() from 192.168.1.10
+[13:44:58.464] [SCORE] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' disconnected (connection lost (Connection reset))
+[13:44:59.783] [SCORE] [INFO ] [gateway-reader] [Gateway] SOLVER 'Bot' disconnected (connection lost (Connection reset))
+[13:45:00.610] [SCORE] [INFO ] [gateway-reader] [Gateway] SOLVER 'Alice' disconnected (connection lost (Connection reset))

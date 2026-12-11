@@ -1,0 +1,62 @@
+==================== TASK-TaskMaster started ====================
+---------------------------------------------------------------------
+ TASK SERVICE commands
+   new                    send a random task
+   new <type>             send a random task of a type
+                          types: REVERSE PRIME SORT COUNT PALINDROME MATH
+   custom <type> <text>   send your own task, e.g.  custom PRIME 97
+                                                    custom SORT 9,4,7,1
+   burst <n>              send n random tasks at once
+   auto <seconds>         send a random task every N seconds
+   stop                   stop auto mode
+   target ALL|ANY|<name>  who receives tasks (ALL = battle, ANY = round robin)
+   services               list services registered at the Gateway
+   score                  show scoreboard (Java RMI)
+   help | quit
+---------------------------------------------------------------------
+[13:27:41.457] [TASK-TaskMaster] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+[13:27:41.487] [TASK-TaskMaster] [INFO ] [gateway-reader] TCP connection established 127.0.0.1:53079 -> localhost:5000. Registering as TASK 'TaskMaster'
+[13:27:41.490] [TASK-TaskMaster] [INFO ] [gateway-reader] REGISTERED at Gateway: Welcome TaskMaster! Online services: TASK=[TaskMaster] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]
+==================== TASK-TaskMaster started ====================
+[13:31:40.495] [TASK-TaskMaster] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+---------------------------------------------------------------------
+ TASK SERVICE commands
+   new                    send a random task
+   new <type>             send a random task of a type
+                          types: REVERSE PRIME SORT COUNT PALINDROME MATH
+   custom <type> <text>   send your own task, e.g.  custom PRIME 97
+                                                    custom SORT 9,4,7,1
+   burst <n>              send n random tasks at once
+   auto <seconds>         send a random task every N seconds
+   stop                   stop auto mode
+   target ALL|ANY|<name>  who receives tasks (ALL = battle, ANY = round robin)
+   services               list services registered at the Gateway
+   score                  show scoreboard (Java RMI)
+   help | quit
+---------------------------------------------------------------------
+[13:31:40.536] [TASK-TaskMaster] [INFO ] [gateway-reader] TCP connection established 127.0.0.1:54502 -> localhost:5000. Registering as TASK 'TaskMaster'
+[13:31:40.541] [TASK-TaskMaster] [INFO ] [gateway-reader] REGISTERED at Gateway: Welcome TaskMaster! Online services: TASK=[TaskMaster] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]
+[13:33:22.418] [TASK-TaskMaster] [WARN ] [gateway-reader] Cannot reach Gateway at localhost:5000 -> Connection reset
+[13:33:22.419] [TASK-TaskMaster] [INFO ] [gateway-reader] Reconnecting in 3 seconds...
+[13:33:25.420] [TASK-TaskMaster] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+[13:33:25.444] [TASK-TaskMaster] [WARN ] [gateway-reader] Cannot reach Gateway at localhost:5000 -> Connection refused: getsockopt
+[13:33:25.445] [TASK-TaskMaster] [INFO ] [gateway-reader] Reconnecting in 3 seconds...
+==================== TASK-TaskMaster started ====================
+[13:44:50.385] [TASK-TaskMaster] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+---------------------------------------------------------------------
+ TASK SERVICE commands
+   new                    send a random task
+   new <type>             send a random task of a type
+                          types: REVERSE PRIME SORT COUNT PALINDROME MATH
+   custom <type> <text>   send your own task, e.g.  custom PRIME 97
+                                                    custom SORT 9,4,7,1
+   burst <n>              send n random tasks at once
+   auto <seconds>         send a random task every N seconds
+   stop                   stop auto mode
+   target ALL|ANY|<name>  who receives tasks (ALL = battle, ANY = round robin)
+   services               list services registered at the Gateway
+   score                  show scoreboard (Java RMI)
+   help | quit
+---------------------------------------------------------------------
+[13:44:50.420] [TASK-TaskMaster] [INFO ] [gateway-reader] TCP connection established 127.0.0.1:64344 -> localhost:5000. Registering as TASK 'TaskMaster'
+[13:44:50.424] [TASK-TaskMaster] [INFO ] [gateway-reader] REGISTERED at Gateway: Welcome TaskMaster! Online services: TASK=[TaskMaster] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]

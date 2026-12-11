@@ -1,0 +1,50 @@
+==================== GATEWAY started ====================
+[13:27:36.304] [GATEWAY] [INFO ] [main] Gateway listening on TCP port 5000
+[13:27:36.307] [GATEWAY] [INFO ] [main] Other laptops must connect to one of these addresses:
+[13:27:36.325] [GATEWAY] [INFO ] [main]     192.168.1.10  (Intel(R) Wireless-AC 9560)   -> --host 192.168.1.10 --port 5000
+[13:27:36.331] [GATEWAY] [INFO ] [main] Heartbeat monitor started (timeout 15 s)
+Gateway commands:  list | stats | help | quit
+[13:27:37.604] [GATEWAY] [INFO ] [acceptor] NEW CONNECTION from 127.0.0.1:53076 (open connections: 1)
+[13:27:37.616] [GATEWAY] [INFO ] [handler-score-ScoreKeeper] REGISTERED SCORE 'ScoreKeeper' (127.0.0.1:53076)  | online: TASK=[] SOLVER=[] SCORE=[ScoreKeeper]
+[13:27:39.424] [GATEWAY] [INFO ] [acceptor] NEW CONNECTION from 127.0.0.1:53077 (open connections: 2)
+[13:27:39.440] [GATEWAY] [INFO ] [handler-solver-Alice] REGISTERED SOLVER 'Alice' (127.0.0.1:53077)  | online: TASK=[] SOLVER=[Alice] SCORE=[ScoreKeeper]
+[13:27:39.510] [GATEWAY] [INFO ] [acceptor] NEW CONNECTION from 127.0.0.1:53078 (open connections: 3)
+[13:27:39.520] [GATEWAY] [INFO ] [handler-solver-Bot] REGISTERED SOLVER 'Bot' (127.0.0.1:53078)  | online: TASK=[] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]
+[13:27:41.480] [GATEWAY] [INFO ] [acceptor] NEW CONNECTION from 127.0.0.1:53079 (open connections: 4)
+[13:27:41.488] [GATEWAY] [INFO ] [handler-task-TaskMaster] REGISTERED TASK 'TaskMaster' (127.0.0.1:53079)  | online: TASK=[TaskMaster] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]
+[13:27:59.914] [GATEWAY] [WARN ] [handler-task-TaskMaster] DISCONNECTED TASK 'TaskMaster' (127.0.0.1:53079) - reason: connection lost (Connection reset)  | online: TASK=[] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]
+[13:28:01.683] [GATEWAY] [WARN ] [handler-solver-Bot] DISCONNECTED SOLVER 'Bot' (127.0.0.1:53078) - reason: connection lost (Connection reset)  | online: TASK=[] SOLVER=[Alice] SCORE=[ScoreKeeper]
+[13:28:02.997] [GATEWAY] [WARN ] [handler-solver-Alice] DISCONNECTED SOLVER 'Alice' (127.0.0.1:53077) - reason: connection lost (Connection reset)  | online: TASK=[] SOLVER=[] SCORE=[ScoreKeeper]
+[13:28:03.961] [GATEWAY] [WARN ] [handler-score-ScoreKeeper] DISCONNECTED SCORE 'ScoreKeeper' (127.0.0.1:53076) - reason: connection lost (Connection reset)  | online: TASK=[] SOLVER=[] SCORE=[]
+==================== GATEWAY started ====================
+[13:31:34.470] [GATEWAY] [INFO ] [main] Gateway listening on TCP port 5000
+[13:31:34.473] [GATEWAY] [INFO ] [main] Other laptops must connect to one of these addresses:
+[13:31:34.487] [GATEWAY] [INFO ] [main]     192.168.1.10  (Intel(R) Wireless-AC 9560)   -> --host 192.168.1.10 --port 5000
+[13:31:34.495] [GATEWAY] [INFO ] [main] Heartbeat monitor started (timeout 15 s)
+Gateway commands:  list | stats | help | quit
+[13:31:36.537] [GATEWAY] [INFO ] [acceptor] NEW CONNECTION from 127.0.0.1:54496 (open connections: 1)
+[13:31:36.549] [GATEWAY] [INFO ] [handler-score-ScoreKeeper] REGISTERED SCORE 'ScoreKeeper' (127.0.0.1:54496)  | online: TASK=[] SOLVER=[] SCORE=[ScoreKeeper]
+[13:31:38.571] [GATEWAY] [INFO ] [acceptor] NEW CONNECTION from 127.0.0.1:54499 (open connections: 2)
+[13:31:38.589] [GATEWAY] [INFO ] [handler-solver-Alice] REGISTERED SOLVER 'Alice' (127.0.0.1:54499)  | online: TASK=[] SOLVER=[Alice] SCORE=[ScoreKeeper]
+[13:31:38.651] [GATEWAY] [INFO ] [acceptor] NEW CONNECTION from 127.0.0.1:54500 (open connections: 3)
+[13:31:38.662] [GATEWAY] [INFO ] [handler-solver-Bot] REGISTERED SOLVER 'Bot' (127.0.0.1:54500)  | online: TASK=[] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]
+[13:31:40.527] [GATEWAY] [INFO ] [acceptor] NEW CONNECTION from 127.0.0.1:54502 (open connections: 4)
+[13:31:40.538] [GATEWAY] [INFO ] [handler-task-TaskMaster] REGISTERED TASK 'TaskMaster' (127.0.0.1:54502)  | online: TASK=[TaskMaster] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]
+==================== GATEWAY started ====================
+[13:44:44.606] [GATEWAY] [INFO ] [main] Gateway listening on TCP port 5000
+[13:44:44.608] [GATEWAY] [INFO ] [main] Other laptops must connect to one of these addresses:
+[13:44:44.621] [GATEWAY] [INFO ] [main]     192.168.1.10  (Intel(R) Wireless-AC 9560)   -> --host 192.168.1.10 --port 5000
+[13:44:44.628] [GATEWAY] [INFO ] [main] Heartbeat monitor started (timeout 15 s)
+Gateway commands:  list | stats | help | quit
+[13:44:46.510] [GATEWAY] [INFO ] [acceptor] NEW CONNECTION from 127.0.0.1:64341 (open connections: 1)
+[13:44:46.520] [GATEWAY] [INFO ] [handler-score-ScoreKeeper] REGISTERED SCORE 'ScoreKeeper' (127.0.0.1:64341)  | online: TASK=[] SOLVER=[] SCORE=[ScoreKeeper]
+[13:44:48.496] [GATEWAY] [INFO ] [acceptor] NEW CONNECTION from 127.0.0.1:64342 (open connections: 2)
+[13:44:48.510] [GATEWAY] [INFO ] [handler-solver-Alice] REGISTERED SOLVER 'Alice' (127.0.0.1:64342)  | online: TASK=[] SOLVER=[Alice] SCORE=[ScoreKeeper]
+[13:44:48.587] [GATEWAY] [INFO ] [acceptor] NEW CONNECTION from 127.0.0.1:64343 (open connections: 3)
+[13:44:48.598] [GATEWAY] [INFO ] [handler-solver-Bot] REGISTERED SOLVER 'Bot' (127.0.0.1:64343)  | online: TASK=[] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]
+[13:44:50.408] [GATEWAY] [INFO ] [acceptor] NEW CONNECTION from 127.0.0.1:64344 (open connections: 4)
+[13:44:50.422] [GATEWAY] [INFO ] [handler-task-TaskMaster] REGISTERED TASK 'TaskMaster' (127.0.0.1:64344)  | online: TASK=[TaskMaster] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]
+[13:44:58.462] [GATEWAY] [WARN ] [handler-task-TaskMaster] DISCONNECTED TASK 'TaskMaster' (127.0.0.1:64344) - reason: connection lost (Connection reset)  | online: TASK=[] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]
+[13:44:59.782] [GATEWAY] [WARN ] [handler-solver-Bot] DISCONNECTED SOLVER 'Bot' (127.0.0.1:64343) - reason: connection lost (Connection reset)  | online: TASK=[] SOLVER=[Alice] SCORE=[ScoreKeeper]
+[13:45:00.609] [GATEWAY] [WARN ] [handler-solver-Alice] DISCONNECTED SOLVER 'Alice' (127.0.0.1:64342) - reason: connection lost (Connection reset)  | online: TASK=[] SOLVER=[] SCORE=[ScoreKeeper]
+[13:45:01.482] [GATEWAY] [WARN ] [handler-score-ScoreKeeper] DISCONNECTED SCORE 'ScoreKeeper' (127.0.0.1:64341) - reason: connection lost (Connection reset)  | online: TASK=[] SOLVER=[] SCORE=[]

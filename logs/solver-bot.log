@@ -1,0 +1,55 @@
+==================== SOLVER-Bot started ====================
+[13:27:39.491] [SOLVER-Bot] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+---------------------------------------------------------------------
+ SOLVER 'Bot' commands
+   list                   show tasks waiting for an answer
+   <taskId> <answer>      answer a task,  e.g.  T001 olleh
+   solve <taskId> <answer>  (same as above)
+   auto on|off            let the worker threads solve tasks automatically
+   score                  show the scoreboard (Java RMI)
+   help | quit
+ YES/NO tasks also accept: po / jo, true / false
+---------------------------------------------------------------------
+[13:27:39.493] [SOLVER-Bot] [INFO ] [main] AUTO mode is ON - tasks are solved by the worker thread pool
+[13:27:39.518] [SOLVER-Bot] [INFO ] [gateway-reader] TCP connection established 127.0.0.1:53078 -> localhost:5000. Registering as SOLVER 'Bot'
+[13:27:39.521] [SOLVER-Bot] [INFO ] [gateway-reader] REGISTERED at Gateway: Welcome Bot! Online services: TASK=[] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]
+[13:27:41.489] [SOLVER-Bot] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' joined from 127.0.0.1:53079
+[13:27:59.915] [SOLVER-Bot] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' disconnected (connection lost (Connection reset))
+==================== SOLVER-Bot started ====================
+[13:31:38.631] [SOLVER-Bot] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+---------------------------------------------------------------------
+ SOLVER 'Bot' commands
+   list                   show tasks waiting for an answer
+   <taskId> <answer>      answer a task,  e.g.  T001 olleh
+   solve <taskId> <answer>  (same as above)
+   auto on|off            let the worker threads solve tasks automatically
+   score                  show the scoreboard (Java RMI)
+   help | quit
+ YES/NO tasks also accept: po / jo, true / false
+---------------------------------------------------------------------
+[13:31:38.632] [SOLVER-Bot] [INFO ] [main] AUTO mode is ON - tasks are solved by the worker thread pool
+[13:31:38.660] [SOLVER-Bot] [INFO ] [gateway-reader] TCP connection established 127.0.0.1:54500 -> localhost:5000. Registering as SOLVER 'Bot'
+[13:31:38.663] [SOLVER-Bot] [INFO ] [gateway-reader] REGISTERED at Gateway: Welcome Bot! Online services: TASK=[] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]
+[13:31:40.540] [SOLVER-Bot] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' joined from 127.0.0.1:54502
+[13:33:22.421] [SOLVER-Bot] [WARN ] [gateway-reader] Cannot reach Gateway at localhost:5000 -> Connection reset
+[13:33:22.421] [SOLVER-Bot] [INFO ] [gateway-reader] Reconnecting in 3 seconds...
+[13:33:25.436] [SOLVER-Bot] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+[13:33:25.450] [SOLVER-Bot] [WARN ] [gateway-reader] Cannot reach Gateway at localhost:5000 -> Connection refused: getsockopt
+[13:33:25.452] [SOLVER-Bot] [INFO ] [gateway-reader] Reconnecting in 3 seconds...
+==================== SOLVER-Bot started ====================
+[13:44:48.569] [SOLVER-Bot] [INFO ] [gateway-reader] Connecting to Gateway localhost:5000 ...
+---------------------------------------------------------------------
+ SOLVER 'Bot' commands
+   list                   show tasks waiting for an answer
+   <taskId> <answer>      answer a task,  e.g.  T001 olleh
+   solve <taskId> <answer>  (same as above)
+   auto on|off            let the worker threads solve tasks automatically
+   score                  show the scoreboard (Java RMI)
+   help | quit
+ YES/NO tasks also accept: po / jo, true / false
+---------------------------------------------------------------------
+[13:44:48.570] [SOLVER-Bot] [INFO ] [main] AUTO mode is ON - tasks are solved by the worker thread pool
+[13:44:48.595] [SOLVER-Bot] [INFO ] [gateway-reader] TCP connection established 127.0.0.1:64343 -> localhost:5000. Registering as SOLVER 'Bot'
+[13:44:48.600] [SOLVER-Bot] [INFO ] [gateway-reader] REGISTERED at Gateway: Welcome Bot! Online services: TASK=[] SOLVER=[Alice, Bot] SCORE=[ScoreKeeper]
+[13:44:50.423] [SOLVER-Bot] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' joined from 127.0.0.1:64344
+[13:44:58.464] [SOLVER-Bot] [INFO ] [gateway-reader] [Gateway] TASK 'TaskMaster' disconnected (connection lost (Connection reset))
